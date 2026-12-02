@@ -54,3 +54,5 @@ gh repo create jht9629-nyu/Claude-Log-Template-private --private --description "
 
 git remote add private https://github.com/jht9629-nyu/Claude-Log-Template-private.git
 git push -u private main
+
+https://github.com/jht9629-nyu/Claude-Log-Template-private
