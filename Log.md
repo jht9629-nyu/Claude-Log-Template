@@ -70,22 +70,3 @@ Press Enter to open https://github.com/login/device in your browser...
 - gh config set -h github.com git_protocol https
   ✓ Configured git protocol
   ✓ Logged in as jht9629-nyu
-
-## In terminal
-
-2026-12-02 16:31:14
-
-```
-A new release of gh is available: 2.100.0 → 2.106.0
-To upgrade, run: brew upgrade gh
-https://github.com/cli/cli/releases/tag/v2.106.0
-
-jht2@jht2-mbp-n2 Claude-Log-Template % gh auth status
-github.com
-  ✓ Logged in to github.com account jht9629-nyu (keyring)
-  - Active account: true
-  - Git operations protocol: https
-  - Token: gho_************************************
-  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'
-
-```
